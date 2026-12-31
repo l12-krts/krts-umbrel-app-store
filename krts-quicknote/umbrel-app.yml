@@ -1,0 +1,43 @@
+manifestVersion: 1
+id: krts-quicknote
+storage:
+  dataRoot: data
+category: files
+name: Quicknote
+version: "4.0.0-pre-build.11"
+tagline: Your notes on every device, and in reach of your AI agents
+description: >-
+  Quicknote is a fast Markdown notebook. This app keeps your notes on your Umbrel and opens them in any browser, with a layout made for phones and the full window on computers.
+
+
+  Everyone who can open this app sees and changes the same notes. Keep "Require Umbrel login" on: it is what guards them.
+
+
+  - Write: a live Markdown editor with tasks, tables that calculate, callouts, code, math, charts and images.
+
+  - Find: folders, search in every note, links between notes, and all open tasks in one list.
+
+  - Sync: connect Quicknote on Windows and Linux. It keeps your notes as plain files, works offline and merges your changes. The address and key are under Settings, Sync.
+
+  - Agents: let Claude Code and other AI agents read and write your notes over MCP. It is off until you turn it on under Settings, Agents. Share all vaults or only some, and make it read-only if you like.
+
+
+  Moving from a sync server you already run? The guide shows how to bring its notes, history and key: https://github.com/l12-krts/quicknote/blob/main/docs/umbrel.md
+releaseNotes: ""
+developer: krts.dev
+website: https://github.com/l12-krts/quicknote
+dependencies: []
+repo: https://github.com/l12-krts/quicknote
+support: https://github.com/l12-krts/quicknote/issues
+port: 7825
+icon: https://raw.githubusercontent.com/l12-krts/krts-umbrel-app-store/master/assets/krts-quicknote/icon.png
+gallery:
+  - https://raw.githubusercontent.com/l12-krts/krts-umbrel-app-store/master/assets/krts-quicknote/1.png
+  - https://raw.githubusercontent.com/l12-krts/krts-umbrel-app-store/master/assets/krts-quicknote/2.png
+  - https://raw.githubusercontent.com/l12-krts/krts-umbrel-app-store/master/assets/krts-quicknote/3.png
+  - https://raw.githubusercontent.com/l12-krts/krts-umbrel-app-store/master/assets/krts-quicknote/4.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: krts.dev
+submission: https://github.com/l12-krts/quicknote
