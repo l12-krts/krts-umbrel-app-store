@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_WHITELIST: "/v1/*,/mcp,/mcp/*"
 
   server:
-    image: ghcr.io/l12-krts/quicknote-server:4.0.0-pre-build.11
+    image: ghcr.io/l12-krts/quicknote-server:4.0.0-pre-build.16
     restart: on-failure
     user: "1000:1000"
     command: ["--web", "/usr/share/quicknote/web"]
