@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: Quicknote
-version: "4.0.0-pre-build.16"
+version: "4.0.0-pre-build.17"
 tagline: Your notes on every device, and in reach of your AI agents
 description: >-
   Quicknote is a fast Markdown notebook. This app keeps your notes on your Umbrel and opens them in any browser, with a layout made for phones and the full window on computers.
@@ -24,18 +24,16 @@ description: >-
 
   Moving from a sync server you already run? The guide shows how to bring its notes, history and key: https://github.com/l12-krts/quicknote/blob/main/docs/umbrel.md
 releaseNotes: >-
-  Your notes are safer in this version, and the web app has many fixes. Nothing changes in how your notes are stored.
+  This version is about the new iPhone app. Nothing changes in the web app, in syncing or in how your notes are stored.
 
 
-  - Notes: what you type stays in the note you typed it in, also when you switch notes quickly or another device changes the same note.
+  - New notes open in one smooth movement.
 
-  - Conflicts: a change that arrives while you choose between two versions is kept.
+  - Swipe from the left edge to go back works everywhere in a note, also while you write.
 
-  - Customize: arrange the interface on a grid. Every piece can have its own style.
+  - The graph moves with your finger and glides on when you let go.
 
-  - Links: links to notes with a # in the title now work, and follow when the note is renamed.
-
-  - Fixes: notes that opened empty on a busy computer, pictures that didn't appear, renaming from search and pinned notes, writing in Japanese and Chinese, and the Back button on phones.
+  - The notes list no longer jumps when you open search, and tapping a note's preview opens the note.
 developer: krts.dev
 website: https://github.com/l12-krts/quicknote
 dependencies: []
